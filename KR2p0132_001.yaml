@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0132/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 散見簡牘合輯江蘇連雲港市海州西漢侍其墓木牘紅野王綺復褕紅丸緣一領衣野王綺復衣完緣一領衣襌衣一領衣復襦一領白丸緣衣練襌襦一領白丸緣衣白丸復絳一衣綺復衣涑黃丸緣一領白野王綺復衣一領涑黃𣲙復褕一領皂丸復褕一領紗復衣一領練襌襦三衣涑黃丸復絳一白丸復一白丸吉一紗復襲一雪丸吉衣出絳繟上襌衣各一領繡一繡復被一綪綺被復一臺復被一雪丸復衣練回上襌各一枝衣縷上襌各一紗羅復衣一復皂𣲙褕一
+  hash: sha256:7a7d709bcddb5e294f5f897997ae228d023e6bad6c14566c9da0df88a06884b9
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0132_CHANT_001-1a.1-h}
+metadata:
+  title: 江蘇連雲港市海州西漢侍其䌛墓木牘
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0132.xml
+hash: sha256:e83ed1bf0501370f967c8c7abcee210586e04b29b2840ecdf5cf2199d688be99

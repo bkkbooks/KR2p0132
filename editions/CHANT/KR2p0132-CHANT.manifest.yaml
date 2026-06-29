@@ -1,0 +1,27 @@
+canonical_identifier: bkk:krp/KR2p0132/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2p0132/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 江蘇連雲港市海州西漢侍其䌛墓木牘
+  identifiers:
+    krp: KR2p0132
+  tags:
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0132.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0132_001-CHANT.yaml, hash: 'sha256:e83ed1bf0501370f967c8c7abcee210586e04b29b2840ecdf5cf2199d688be99'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0132_001-CHANT.markers.yaml, hash: 'sha256:60d0f3b4a86796e87bb621cb7bcee351421bc922018360e567ee411eef06c8ee'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR2p0132_CHANT_001-1a.1-h, span: [body, 0, 184]}
+  label: 散見簡牘合輯江蘇連雲港市海州西漢侍其墓木牘
+  type: section
+  level: 1
+hash: sha256:4a9220f2bde692003fa4d6011d7dbb73004f617843d13d2710b8a6aa094a6aac
