@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2p0132/v1
 canonical_location: https://kanripo.org/bkk/KR2p0132/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 江蘇連雲港市海州西漢侍其䌛墓木牘
   identifiers:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 散見簡牘合輯江蘇連雲港市海州西漢侍其墓木牘
   type: section
   level: 1
-hash: sha256:195993b31a5680a8b2dece7c9b6ba1fde8af4c00eeb36df37f92f4af62899e6e
+hash: sha256:7d08df6ff5e286cadda0e6565f666c122c9e8a49150d9669d48554a8daee48df
